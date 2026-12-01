@@ -38,6 +38,6 @@ jobs:
       - name: Verify artifact checksum
         run: |
           curl --fail --location --output /tmp/CloudXBidMachineAdapter.xcframework.zip \
-            https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-bidmachine/releases/download/binary/4000000.0.0/CloudXBidMachineAdapter.xcframework.zip
+            https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-bidmachine/releases/download/binary/4000001.0.0/CloudXBidMachineAdapter.xcframework.zip
           test "$(swift package compute-checksum /tmp/CloudXBidMachineAdapter.xcframework.zip)" = \
-            "25d8e6462c7f27f9cbeb344a01b56670929390a8972abee29e4d7c84408d4772"
+            "5ac8ecae8726abee0dd6efa29d941c6ff34f2e891b33ffd2ff2acef5871e2d60"
