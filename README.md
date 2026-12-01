@@ -24,6 +24,7 @@ flag to retain the CloudX registration code.
 
 | Package version | CloudX adapter | BidMachine SDK |
 | --- | --- | --- |
+| `4000001.0.0` | `4.0.0.1` | `4.0.0` |
 | `4000000.0.0` | `4.0.0.0` | `4.0.0` |
 | `3080200.0.0` | `3.8.2.0` | `3.8.2` |
 

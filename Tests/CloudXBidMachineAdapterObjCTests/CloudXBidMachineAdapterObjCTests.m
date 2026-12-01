@@ -8,7 +8,7 @@
 @implementation CloudXBidMachineAdapterObjCTests
 
 - (void)testFrameworkIsLinked {
-    XCTAssertEqualObjects(CLXBidMachineAdapterVersion, @"4.0.0.0");
+    XCTAssertEqualObjects(CLXBidMachineAdapterVersion, @"4.0.0.1");
     XCTAssertNotNil(NSClassFromString(@"CLXBidMachineInitializer"));
 }
 
