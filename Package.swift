@@ -16,7 +16,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/cloudx-io/cloudx-ios-swift-package-core.git",
-            from: "3.11.0"
+            from: "3.12.0"
         ),
         .package(
             url: "https://github.com/bidmachine/BidMachine-SPM.git",
@@ -26,8 +26,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "CloudXBidMachineAdapter",
-            url: "https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-bidmachine/releases/download/binary/3080200.0.0/CloudXBidMachineAdapter.xcframework.zip",
-            checksum: "484d97c96b1a307fd119d3e0177fffad3a86762c4bbc8410ce5c07ee19153525"
+            url: "https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-bidmachine/releases/download/binary/3080201.0.0/CloudXBidMachineAdapter.xcframework.zip",
+            checksum: "17f2cd4d7fdedab1834b0a87d53313126e290d7707effce4b14b270477f5534c"
         ),
         .target(
             name: "CloudXBidMachineAdapterPackage",
