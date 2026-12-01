@@ -26,6 +26,7 @@ flag to retain the CloudX registration code.
 | --- | --- | --- |
 | `4000001.0.0` | `4.0.0.1` | `4.0.0` |
 | `4000000.0.0` | `4.0.0.0` | `4.0.0` |
+| `3080201.0.0` | `3.8.2.1` | `3.8.2` |
 | `3080200.0.0` | `3.8.2.0` | `3.8.2` |
 
 The package installs CloudX Core and BidMachine SDK as dependencies. Import `CloudXCore` in the application. The adapter registers when the application loads.
