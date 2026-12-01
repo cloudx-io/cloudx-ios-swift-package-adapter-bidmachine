@@ -6,7 +6,7 @@ This repository distributes the BidMachine adapter for the CloudX iOS SDK.
 
 - iOS 15 or later
 - Xcode 16 or later
-- CloudX Core 3.11.0 or later
+- CloudX Core 3.12.0 or later
 
 ## Installation
 
